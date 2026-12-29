@@ -1,0 +1,6 @@
+Name Java Python C Total
+chandu 88 90 78 256 sai 92 72 98 262 ammu 89 75 80 244 ram 90 79 84 253
+
+CLASS TOPPER
+
+Name : sai Total : 262 Percentage : 87.33333333333333%
